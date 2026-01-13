@@ -1,0 +1,45 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# Test Results
+TestResults/
+*.trx
+
+# Reports
+Reports/
+
+# Dependencies
+packages/
+.nuget/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local environment files
+.env
+.env.local
+appsettings.local.json
+
+# Temporary files
+*.tmp
+*.log
